@@ -1,0 +1,12 @@
+[
+    {
+        "tipo": "SSH_LOGIN_FAIL",
+        "severidade": "alta",
+        "descricao": "Possível brute force SSH"
+    },
+    {
+        "tipo": "PORT_SCAN",
+        "severidade": "critica",
+        "descricao": "Possível port scan"
+    }
+]
